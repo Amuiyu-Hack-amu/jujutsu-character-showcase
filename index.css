@@ -845,6 +845,22 @@ blockquote {
     color: var(--text);
 }
 
+.visit-counter {
+    display: inline-flex;
+    min-height: 24px;
+    align-items: center;
+    transition: opacity .2s ease;
+}
+
+.visit-counter:hover {
+    opacity: .8;
+}
+
+.visit-counter img {
+    display: block;
+    max-width: 100%;
+}
+
 @media (max-width: 700px) {
     .site-header,
     .site-footer,
