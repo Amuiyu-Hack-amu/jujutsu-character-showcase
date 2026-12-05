@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#090b16">
-    <meta name="description" content="A fan-made introduction to Satoru Gojo, Yuji Itadori, and Ryomen Sukuna.">
+    <meta name="description" content="Browse character portraits from across Jujutsu Kaisen, with search and filters for women, students, sorcerers, and curses.">
     <title>Jujutsu Kaisen — Beyond the Limit</title>
     <link rel="stylesheet" href="index.css">
 </head>
@@ -49,62 +49,28 @@
         <section class="character-showcase section-wrap" id="characters" aria-labelledby="characters-title">
             <div class="section-kicker">02 <span>— MEET THE CAST</span></div>
             <div class="character-heading">
-                <h2 id="characters-title">Three worlds.<br><span>One cursed energy.</span></h2>
-                <p>Get to know the sorcerers and curses who shape the story. Hover over a card, or open a profile for more.</p>
+                <h2 id="characters-title">The whole cast.<br><span>Choose your side.</span></h2>
+                <p>Browse characters from the official series profiles, including students, sorcerers, curses, and women from across the story.</p>
             </div>
-            <div class="character-grid">
-                <article class="character-card gojo-card">
-                    <div class="character-portrait">
-                        <img src="https://jujutsukaisen.jp/images/chara_category1/chara_detail7.png" alt="Satoru Gojo in his dark uniform" loading="lazy">
-                        <span class="character-rank">SPECIAL GRADE</span>
-                        <span class="portrait-number">01</span>
-                    </div>
-                    <div class="character-info">
-                        <p class="character-role">THE TEACHER</p>
-                        <h3>Satoru <span>Gojo</span></h3>
-                        <p class="character-summary">Tokyo Jujutsu High's confident teacher, known as the strongest sorcerer.</p>
-                        <details>
-                            <summary>Open profile <span aria-hidden="true">+</span></summary>
-                            <p>With the Limitless technique and Six Eyes, Gojo protects his students while challenging the old rules of jujutsu society.</p>
-                        </details>
-                    </div>
-                </article>
-
-                <article class="character-card yuji-card">
-                    <div class="character-portrait">
-                        <img src="https://jujutsukaisen.jp/images/chara_shimetsu/chara_detail1.png" alt="Yuji Itadori in his school uniform" loading="lazy">
-                        <span class="character-rank">JUJUTSU HIGH · FIRST YEAR</span>
-                        <span class="portrait-number">02</span>
-                    </div>
-                    <div class="character-info">
-                        <p class="character-role">THE VESSEL</p>
-                        <h3>Yuji <span>Itadori</span></h3>
-                        <p class="character-summary">A kind-hearted student with remarkable strength and an unshakable sense of duty.</p>
-                        <details>
-                            <summary>Open profile <span aria-hidden="true">+</span></summary>
-                            <p>After becoming the vessel of Sukuna, Yuji chooses to face danger head-on and fight for a meaningful future for others.</p>
-                        </details>
-                    </div>
-                </article>
-
-                <article class="character-card sukuna-card">
-                    <div class="character-portrait">
-                        <img src="https://jujutsukaisen.jp/images/chara_category4/chara_detail99.png" alt="Ryomen Sukuna, the King of Curses" loading="lazy">
-                        <span class="character-rank">KING OF CURSES</span>
-                        <span class="portrait-number">03</span>
-                    </div>
-                    <div class="character-info">
-                        <p class="character-role">THE CURSE</p>
-                        <h3>Ryomen <span>Sukuna</span></h3>
-                        <p class="character-summary">An ancient, fearsome curse sharing Yuji's body—and never his ideals.</p>
-                        <details>
-                            <summary>Open profile <span aria-hidden="true">+</span></summary>
-                            <p>Sukuna's immense power and ruthless ambition make him one of the most dangerous forces in the jujutsu world.</p>
-                        </details>
-                    </div>
-                </article>
+            <div class="directory-tools">
+                <label class="search-box" for="character-search">
+                    <span aria-hidden="true">⌕</span>
+                    <input id="character-search" type="search" placeholder="Search characters..." autocomplete="off">
+                    <kbd>/</kbd>
+                </label>
+                <div class="directory-filters" role="group" aria-label="Filter characters">
+                    <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Everyone</button>
+                    <button class="filter-button" type="button" data-filter="women" aria-pressed="false">Women</button>
+                    <button class="filter-button" type="button" data-filter="students" aria-pressed="false">Students</button>
+                    <button class="filter-button" type="button" data-filter="sorcerers" aria-pressed="false">Sorcerers</button>
+                    <button class="filter-button" type="button" data-filter="curses" aria-pressed="false">Curses</button>
+                </div>
             </div>
-            <p class="image-credit">Character artwork: <a href="https://jujutsukaisen.jp/character/" target="_blank" rel="noopener noreferrer">official Jujutsu Kaisen website</a>.</p>
+            <p class="directory-count" id="character-count" aria-live="polite"></p>
+            <div class="character-grid" id="character-grid" role="list"></div>
+            <p class="empty-state" id="empty-state" hidden>No characters match that search. Try another name or filter.</p>
+            <noscript><p class="empty-state">Enable JavaScript to browse the character directory.</p></noscript>
+            <p class="image-credit">Character artwork from the <a href="https://jujutsukaisen.jp/character/" target="_blank" rel="noopener noreferrer">official Jujutsu Kaisen character pages</a> and <a href="https://jujutsukaisen-movie.jp/character/" target="_blank" rel="noopener noreferrer">movie character page</a>.</p>
         </section>
 
         <section class="abilities section-wrap" id="abilities" aria-labelledby="abilities-title">
@@ -144,5 +110,6 @@
         <p>A fan-made page for the limitless curious.</p>
         <a href="#home" class="back-to-top">Back to top ↑</a>
     </footer>
+    <script src="characters.js" defer></script>
 </body>
 </html>
